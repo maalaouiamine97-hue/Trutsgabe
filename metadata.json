@@ -1,0 +1,6 @@
+{
+  "name": "Trust Gabe",
+  "description": "A snarky 2D troll precision platformer with deceptive traps, instant respawns, 10 handcrafted levels, and Gabe's sarcastic commentary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

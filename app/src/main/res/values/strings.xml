@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Trust Gabe</string>
+    <string name="game_title">TRUST GABE</string>
+    <string name="game_subtitle">A totally fair platformer.</string>
+    <string name="play_button">PLAY</string>
+    <string name="level_select_title">SELECT LEVEL</string>
+    <string name="label_level">LEVEL</string>
+    <string name="label_deaths">DEATHS</string>
+    <string name="label_best">BEST</string>
+    <string name="label_cleared">CLEARED</string>
+    <string name="label_total_deaths">TOTAL DEATHS</string>
+    <string name="btn_restart">Restart level</string>
+    <string name="btn_levels">Level select</string>
+    <string name="btn_sfx_toggle">Toggle sound effects</string>
+    <string name="btn_gabe_toggle">Toggle Gabe commentary</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_next_level">NEXT LEVEL</string>
+    <string name="btn_replay">REPLAY</string>
+    <string name="btn_menu">LEVELS</string>
+    <string name="level_clear_title">STAGE CLEARED</string>
+    <string name="victory_title">YOU BEAT GABE</string>
+    <string name="victory_subtitle">Impossible. Probably a glitch.</string>
+    <string name="gabe_name">GABE</string>
+    <string name="gabe_muted_label">Gabe is muted (for your sanity)</string>
+    <string name="ctrl_left">Move left</string>
+    <string name="ctrl_right">Move right</string>
+    <string name="ctrl_jump">Jump</string>
+    <string name="controls_hint">A/D or Arrows to move · Space/W/Up to jump · R restart</string>
+</resources>
